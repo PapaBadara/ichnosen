@@ -12,6 +12,7 @@ import {
   FlaskConical,
   Menu,
   X,
+  ArrowUpRight,
 } from "lucide-react";
 import { groupByTaxon, useData } from "../context/DataContext";
 import "./landing.css";
@@ -241,6 +242,9 @@ export function Landing() {
               <Link key={t.taxon_id} to={`/catalogue?taxon=${t.taxon_id}`} className="lp-specimen" title={t.nom_taxon}>
                 <figure style={{ margin: 0, height: "100%" }}>
                   <img src={t.photo!} alt={t.nom_taxon} loading="lazy" />
+                  <span className="lp-specimen-arrow" aria-hidden="true">
+                    <ArrowUpRight size={18} strokeWidth={2} />
+                  </span>
                   <figcaption>{t.nom_taxon}</figcaption>
                 </figure>
               </Link>

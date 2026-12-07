@@ -4,10 +4,11 @@ export function KpiCard({ value, label }: { value: number | string; label: strin
   return (
     <div
       style={{
-        background: "linear-gradient(135deg, var(--surface-2), var(--surface-3))",
+        background: "var(--surface-1)",
         borderRadius: "var(--radius-lg)",
-        padding: "18px 22px",
-        borderLeft: "4px solid var(--brand-copper)",
+        padding: "20px 22px",
+        border: "1px solid var(--border)",
+        boxShadow: "inset 0 1px 0 rgba(255, 255, 255, 0.05), 0 16px 32px -22px rgba(0, 0, 0, 0.8)",
       }}
     >
       <h2 style={{ fontSize: "2rem", color: "var(--brand-cream)", margin: 0 }}>{value}</h2>

@@ -53,16 +53,19 @@
 
 .lp-header {
   position: sticky;
-  top: 0;
+  top: 16px;
   z-index: 10;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 16px;
-  padding: 16px 40px;
-  background: rgba(14, 12, 10, 0.85);
-  backdrop-filter: blur(8px);
-  border-bottom: 1px solid var(--border);
+  margin: 16px 40px 0;
+  padding: 14px 28px;
+  background: rgba(23, 20, 15, 0.8);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  box-shadow: 0 12px 32px -14px rgba(0, 0, 0, 0.6);
 }
 
 .lp-brand {
@@ -111,7 +114,7 @@
 
 /* Décalage pour l'en-tête collant lors du défilement vers une ancre */
 .lp section[id] {
-  scroll-margin-top: 72px;
+  scroll-margin-top: 96px;
 }
 
 .lp-nav-link {
@@ -212,6 +215,20 @@
   transform: scale(1.06);
 }
 
+.lp-specimen-arrow {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 1;
+  color: var(--brand-copper);
+  filter: drop-shadow(0 1px 3px rgba(0, 0, 0, 0.7));
+  transition: transform 0.2s;
+}
+
+.lp-specimen:hover .lp-specimen-arrow {
+  transform: translate(2px, -2px);
+}
+
 .lp-specimen figcaption {
   position: absolute;
   inset: auto 0 0 0;
@@ -302,6 +319,7 @@
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
   padding: 24px;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05), 0 16px 32px -22px rgba(0, 0, 0, 0.8);
 }
 
 .lp-card h3 {
@@ -480,7 +498,9 @@
   }
 
   .lp-header {
-    padding: 10px 16px;
+    top: 12px;
+    margin: 12px 12px 0;
+    padding: 9px 14px;
   }
 
   .lp-header-cta {
@@ -494,7 +514,7 @@
   /* Menu hamburger : sections dans un panneau déroulant sous l'en-tête */
   .lp-nav {
     position: absolute;
-    top: 100%;
+    top: calc(100% + 8px);
     left: 0;
     right: 0;
     z-index: 1;
@@ -505,7 +525,8 @@
     margin: 0;
     padding: 8px 12px 14px;
     background: var(--page-plane);
-    border-bottom: 1px solid var(--border);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
     box-shadow: 0 16px 32px rgba(0, 0, 0, 0.45);
   }
 
@@ -536,7 +557,7 @@
   }
 
   .lp section[id] {
-    scroll-margin-top: 72px;
+    scroll-margin-top: 88px;
   }
 
   .lp-lead {
@@ -545,6 +566,16 @@
 
   .lp-specimen:nth-child(3n + 2) {
     transform: none;
+  }
+
+  .lp-specimen-arrow {
+    top: 6px;
+    right: 6px;
+  }
+
+  .lp-specimen-arrow svg {
+    width: 14px;
+    height: 14px;
   }
 
   .lp-grid-4 {

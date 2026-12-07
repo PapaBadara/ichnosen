@@ -5,8 +5,9 @@ export function ChartCard({ height = 320, legend, children }: { height?: number;
     <div
       style={{
         background: "var(--surface-1)",
-        borderRadius: 12,
+        borderRadius: "var(--radius-lg)",
         border: "1px solid var(--border)",
+        boxShadow: "inset 0 1px 0 rgba(255, 255, 255, 0.05), 0 16px 32px -22px rgba(0, 0, 0, 0.8)",
         padding: "8px 8px 0",
       }}
     >
