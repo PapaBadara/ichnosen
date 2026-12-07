@@ -20,13 +20,14 @@
   --brand-cream: #d6ccc2;
   --brand-black: #000000;
 
-  /* Categorical (validated: adjacent-safe for all 6, all-pairs-safe for the first 3) */
+  /* Categorical : dégradé monochrome cuivre (charte Ichnosen — aucune teinte hors
+     palette), ordre alterné foncé/clair pour rester distinguable entre voisins. */
   --series-1: #c5782d; /* copper, brand */
-  --series-2: #2f9e8f; /* teal */
-  --series-3: #7a5fb0; /* violet */
-  --series-4: #c0524f; /* rose */
-  --series-5: #a8932c; /* olive-gold */
-  --series-6: #3d7ab8; /* blue */
+  --series-2: #3a2c1c; /* copper, très foncé */
+  --series-3: #e6a355; /* copper, très clair */
+  --series-4: #6b4a26; /* copper, foncé */
+  --series-5: #d98f44; /* copper, clair */
+  --series-6: #96612c; /* copper, moyen */
 
   /* Sequential (single hue: copper), from low to high magnitude */
   --seq-1: #3a2c1c;

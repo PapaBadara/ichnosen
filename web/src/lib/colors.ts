@@ -1,6 +1,6 @@
-// Validated categorical palette (see project notes): first 3 slots are
-// all-pairs safe (used for Source, shown on the map); all 6 are adjacent-safe
-// (used for stacked/grouped bars where spatial adjacency matters).
+// Palette catégorielle conforme à la charte Ichnosen (aucune teinte hors
+// palette) : dégradé monochrome cuivre, ordre alterné foncé/clair pour rester
+// distinguable entre voisins (barres groupées/empilées, treemap, sunburst).
 export const SERIES = [
   "var(--series-1)",
   "var(--series-2)",
@@ -10,7 +10,7 @@ export const SERIES = [
   "var(--series-6)",
 ];
 
-export const SERIES_HEX = ["#c5782d", "#2f9e8f", "#7a5fb0", "#c0524f", "#a8932c", "#3d7ab8"];
+export const SERIES_HEX = ["#c5782d", "#3a2c1c", "#e6a355", "#6b4a26", "#d98f44", "#96612c"];
 
 export const SEQUENTIAL_HEX = ["#3a2c1c", "#6b4a26", "#96612c", "#c5782d", "#e6a355"];
 
