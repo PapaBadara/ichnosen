@@ -276,7 +276,24 @@ export function DataTable<T>({
               </tr>
             ) : (
               pageRows.map((row) => (
-                <tr key={rowKey(row)}>
+                <tr
+                  key={rowKey(row)}
+                  className={onView ? "dt-row-clickable" : undefined}
+                  title={onView ? "Voir le détail" : undefined}
+                  tabIndex={onView ? 0 : undefined}
+                  role={onView ? "button" : undefined}
+                  onClick={onView ? () => onView(row) : undefined}
+                  onKeyDown={
+                    onView
+                      ? (e) => {
+                          if (e.key === "Enter" || e.key === " ") {
+                            e.preventDefault();
+                            onView(row);
+                          }
+                        }
+                      : undefined
+                  }
+                >
                   {columns.map((col) => {
                     const raw = asText(col.value(row));
                     return (
@@ -292,7 +309,13 @@ export function DataTable<T>({
                   })}
                   {onView && (
                     <td className="dt-actions" style={{ textAlign: "right" }}>
-                      <button className="dt-view" onClick={() => onView(row)}>
+                      <button
+                        className="dt-view"
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          onView(row);
+                        }}
+                      >
                         <Eye size={14} strokeWidth={1.75} aria-hidden />
                         Détail
                       </button>

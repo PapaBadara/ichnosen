@@ -198,8 +198,17 @@ th[style*="right"] .dt-sort {
   border-bottom: none;
 }
 
+.dt-row-clickable {
+  cursor: pointer;
+}
+
 .dt-table tbody tr:hover td {
   background: var(--surface-1);
+}
+
+.dt-row-clickable:focus-visible td:first-child {
+  outline: 2px solid var(--brand-copper);
+  outline-offset: -2px;
 }
 
 .dt-null {

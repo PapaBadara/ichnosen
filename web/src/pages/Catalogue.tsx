@@ -40,7 +40,10 @@ function Thumb({ taxon, onOpen }: { taxon: { photo: string | null; nom_taxon: st
   return (
     <button
       className="dt-thumb"
-      onClick={() => onOpen({ src: taxon.photo!, alt: taxon.nom_taxon })}
+      onClick={(e) => {
+        e.stopPropagation();
+        onOpen({ src: taxon.photo!, alt: taxon.nom_taxon });
+      }}
       title="Agrandir la photo"
       aria-label={`Agrandir la photo de ${taxon.nom_taxon}`}
     >
